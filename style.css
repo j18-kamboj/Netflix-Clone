@@ -1,0 +1,361 @@
+@font-face {
+    font-family: 'NetflixFont';
+    src: url('assets/NetflixSans-Regular.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'NetflixBoldFont';
+    src: url('assets/NetflixSans-Bold.otf') format('truetype');
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "NetflixFont";
+}
+
+body {
+    background-color: black;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.bannerimage {
+    max-width: 100%;
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    display: flex;
+    width: 1000px;
+    justify-content: space-between;
+    padding-top: 20px;
+    max-width: 80%;
+}
+
+nav img {
+    width: 150px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+#lang {
+    border: solid .1px rgb(116, 116, 116);
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    padding: 7px 15px;
+    font-size: 18px;
+
+}
+
+
+#signin {
+    background-color: #E50914;
+    border: 0px;
+    padding: 7px 10px;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.sidebuttons {
+    padding-top: 8.5px;
+}
+
+.wlcmtxt {
+    color: white;
+    position: absolute;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 600px;
+    gap: 20px;
+    text-align: center;
+}
+
+.wlcmtxt h1 {
+    font-size: 50px;
+    font-family: "NetflixBoldFont";
+}
+
+#mail {
+    width: 370px;
+    height: 35px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.477);
+    color: white;
+
+}
+
+.emailbuttons {
+    display: flex;
+    gap: .5%;
+}
+
+#getstarted {
+    font-family: "NetflixBoldFont";
+    border: none;
+    background-color: #E50914;
+    color: white;
+    width: 150px;
+    font-size: 22px;
+}
+
+.cards {
+    margin: 50px auto;
+    width: 930px;
+}
+
+.card img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: black;
+    position: absolute;
+    font-size: 100px;
+    top: 150px;
+    left: -15px;
+    font-family: "NetflixBoldFont";
+    -webkit-text-stroke: 1px white;
+}
+
+.card {
+    transition: 0.2s;
+    position: relative;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    transition: .2s;
+    position: relative;
+    cursor: pointer;
+}
+
+.cards h2,
+.reasons h2 {
+    color: white;
+    padding-bottom: 20px;
+}
+
+.trending {
+    padding: 20px 20px;
+    display: flex;
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 30px;
+    scrollbar-width: none;
+    overflow-y: hidden;
+}
+
+.reasoncards {
+    padding: 20px 20px;
+    display: flex;
+    overflow: auto;
+    justify-content: center;
+    gap: 30px;
+}
+
+.rcard p {
+    color: white;
+}
+
+.rcard {
+    padding: 30px 15px;
+    border-radius: 15px;
+    height: 250px;
+    width: 200px;
+    background: linear-gradient(to bottom right, #1c1d4a, #1b0a15);
+}
+
+
+.faq {
+    color: white;
+    margin: 50px auto;
+    width: 930px;
+}
+
+.ques,
+.ans {
+    background-color: rgb(55, 55, 55);
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.ques {
+    margin-top: 5px;
+    user-select: none;
+}
+
+.ans {
+    display: none;
+}
+
+.cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    width: 930px;
+}
+
+.cta p {
+    color: white;
+    padding: 20px;
+}
+
+.links {
+    margin: auto;
+    width: 930px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px 80px;
+}
+
+.links a {
+    color: white;
+}
+
+.call {
+    margin: auto;
+    color: white;
+    width: 930px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.call a {
+    color: white;
+}
+
+.lngbtn {
+    margin: auto;
+    width: 930px;
+    margin-top: 50px;
+}
+
+.lastxt {
+    color: white;
+    width: 930px;
+    margin: 70px auto;
+}
+
+@media (max-width: 900px) {
+    .banner {
+        overflow-x: hidden;
+    }
+
+    nav img {
+        width: 100px;
+    }
+
+    .sidebuttons {
+        padding-top: 0px;
+    }
+
+    #lang {
+        font-size: 11px;
+    }
+
+    #signin {
+        font-size: 11px;
+    }
+
+    .bannerimage {
+        height: 65vh;
+        max-width: none;
+    }
+
+    .wlcmtxt {
+        top: 136px;
+        width: 70vw;
+    }
+
+    .wlcmtxt h1 {
+        font-size: 3.5vh;
+    }
+
+    #mail {
+        width: 50vw;
+    }
+
+    #getstarted {
+        width: 20vw;
+        font-size: 14px;
+    }
+
+    .cards {
+        width: 80vw;
+        margin: 15px auto;
+    }
+
+    .cards h2 {
+        padding-top: 20px;
+    }
+
+    .card img {
+        width: 120px;
+    }
+
+    .card h3 {
+        font-size: 70px;
+        top: 86px;
+    }
+
+    .reasoncards {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 20px 0px;
+    }
+
+    .rcard {
+        height: 150px;
+        width: 100%;
+        padding-top: 10px;
+        font-size: small;
+    }
+
+    .faq {
+        width: 80vw;
+        font-size: small;
+        margin: 15px auto;
+    }
+
+    .cta {
+        width: 80vw;
+        font-size: small;
+    }
+
+    .cta p {
+        padding: 15px 0px;
+    }
+
+
+    .links {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+
+    .lngbtn select {
+        width: 100px;
+    }
+
+    .call,
+    .links,
+    .lngbtn,
+    .lastxt {
+        width: 80vw;
+    }
+
+}
