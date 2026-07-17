@@ -12,7 +12,7 @@ A responsive **Netflix landing page clone** built using **HTML, CSS, and JavaScr
 
 ## 📸 Preview
 
-![Project Screenshot](images/screenshot.png)
+![Project Screenshot](demo.gif)
 
 ---
 
@@ -56,6 +56,7 @@ Netflix-Clone
         ├── LL.jpg
         ├── Maa_Behen.webp
         └── Sanju.jpg
+├──demo.gif
 └──README.md
 ```
 
