@@ -125,13 +125,10 @@ This project is not affiliated with or endorsed by Netflix.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Connect with Me
 
-**Jatin Kamboj**
-
-GitHub: https://github.com/j18-kamboj/
-
-LinkedIn: https://linkedin.com/in/jatinkamboj-/
+If you'd like to connect, discuss ideas, or collaborate on projects, feel free to reach out on LinkedIn.
+https://linkedin.com/in/jatinkamboj-/
 
 ---
 
